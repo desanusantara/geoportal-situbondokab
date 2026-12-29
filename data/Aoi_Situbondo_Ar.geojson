@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "Aoi_Situbondo_Ar",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "id": 1, "NmObj": "AOI Kab. Situbondo" }, "geometry": { "type": "MultiPolygon", "coordinates": [ [ [ [ 113.532188290189339, -7.528425864373979 ], [ 114.514907468960189, -7.528072022898534 ], [ 114.515722935286362, -8.064648865519619 ], [ 113.529743309413121, -8.06791640363353 ], [ 113.532188290189339, -7.528425864373979 ] ] ] ] } }
+]
+}
